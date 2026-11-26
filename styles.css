@@ -1,0 +1,51 @@
+h1, h2 {
+    color:rgb(87, 255, 20); 
+    background-color: rgb(55, 55, 233);
+    padding: 33px;
+    margin: 5ex;
+    display: inline-block;
+    height: 1em;
+    overflow: auto;
+    border: solid black 4px;
+    border-radius: 12px; 
+}
+h2 
+#seznam li .trida {
+    padding: 2ex;
+    background-color: brown;
+}
+.trida {
+    color: blue;
+    background-color: aqua;
+}
+nav {
+    font-size: 1.5em;
+    position: relative;
+}
+nav li a {
+    display: inline-block;
+    padding: 14px;
+    background-color: black;
+    color: aliceblue;
+    text-decoration: none;
+    border-radius: 7px;
+    border: 1px solid black;
+}
+nav li a:hover {
+    color: black;
+    background-color: aliceblue;
+    border-color: black;
+}
+.posun {
+    position: absolute;
+    margin: 0px;
+    left: 0px;
+    top: 0px;
+    z-index: 100;
+    opacity: 0.5;
+}
+#kolecko {
+    background-color: aquamarine;
+    height: 30px;
+    
+}
